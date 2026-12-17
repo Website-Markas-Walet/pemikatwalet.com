@@ -4,4 +4,4 @@ Allow: /
 Disallow: /cms/
 Disallow: /*.md$
 
-Sitemap: https://pemikatwalet.com/sitemap_index.xml
+Sitemap: https://pemikatwalet.com/sitemap.xml
